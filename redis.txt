@@ -1,0 +1,19 @@
+Commands
+
+1. ping
+2. docker ps
+3. docker exec -it f2bc53133769 bash
+4. redis-cli ping
+5. redis-cli # now connected in our redis server
+6. set name chinmay
+7. get name
+8. set user:1 chinmay
+- set user:2 john
+- set user:3 jane
+- set msg:1 hey
+- set msg:2 hello
+- set msg:3 how_are_you nx
+- set msg:3 something_else nx #(nil)
+- 
+
+
